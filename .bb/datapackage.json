@@ -1,0 +1,62 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [{
+    "url": "brick/data.parquet",
+    "tableSchema": {
+      "columns": [
+        {
+          "name": "id",
+          "titles": "Record ID",
+          "dc:description": "Unique identifier for the composition record",
+          "datatype": "integer"
+        },
+        {
+          "name": "compound_id",
+          "titles": "Compound ID",
+          "dc:description": "Internal identifier for the polyphenol compound",
+          "datatype": "integer"
+        },
+        {
+          "name": "compound_name",
+          "titles": "Compound Name",
+          "dc:description": "Common name of the polyphenol",
+          "datatype": "string"
+        },
+        {
+          "name": "food_id",
+          "titles": "Food ID",
+          "dc:description": "Internal identifier for the food source",
+          "datatype": "integer"
+        },
+        {
+          "name": "food_name",
+          "titles": "Food Name",
+          "dc:description": "Name of the food source",
+          "datatype": "string"
+        },
+        {
+          "name": "smiles",
+          "titles": "SMILES",
+          "dc:description": "SMILES representation of the compound structure",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000018"
+        },
+        {
+          "name": "cas_number",
+          "titles": "CAS RN",
+          "dc:description": "CAS Registry Number",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000446"
+        },
+        {
+            "name": "content",
+            "titles": "Content Value",
+            "dc:description": "Measured content of the polyphenol in the food",
+            "datatype": "number"
+        }
+      ],
+      "primaryKey": "id"
+    }
+  }],
+  "dc:conformsTo": "http://www.w3.org/ns/csvw"
+}

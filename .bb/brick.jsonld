@@ -1,0 +1,24 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "schema": "https://schema.org/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "prov": "http://www.w3.org/ns/prov#"
+    }
+  ],
+  "@type": "schema:Dataset",
+  "schema:name": "phenol-explorer-db",
+  "schema:description": "The Phenol-Explorer database is the first comprehensive database on polyphenol content in foods. It contains more than 35,000 content values for 500 polyphenols in over 400 foods. The data were collected from more than 1,300 scientific publications and evaluated by food scientists. The database includes detailed information on food composition, including polyphenol content determined by chromatography or chromatography-mass spectrometry. It also provides chemical structures (SMILES) for the compounds.",
+  "schema:keywords": ["polyphenols", "food-composition", "metabolism", "chemistry", "nutrition"],
+  "dcterms:license": "http://phenol-explorer.eu/about/conditions-of-use",
+  "schema:dateCreated": "2026-01-29",
+  "schema:version": "3.6",
+  "schema:creator": {"@type": "schema:Organization", "schema:name": "BioBricks.ai"},
+  "dcat:distribution": [{
+    "@type": "dcat:Distribution",
+    "dcat:downloadURL": "brick/data.parquet",
+    "dcat:mediaType": "application/x-parquet"
+  }]
+}
