@@ -1,0 +1,36 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/phenol-explorer-db",
+  "dcterms:title": "Phenol-Explorer: comprehensive database on polyphenol content in foods",
+  "dcterms:description": "The first comprehensive database on polyphenol content in foods: >35,000 content values for ~500 polyphenols across >400 foods, plus compound structures (SMILES) and CAS numbers. Built by downloading the Phenol-Explorer CSV/XLSX exports (compounds, foods, composition data, metabolites) from phenol-explorer.eu. Originally developed by INRA (French National Institute for Agricultural Research).",
+  "dcterms:license": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "biobricks:licenseName": "CC BY-NC-SA 3.0",
+  "biobricks:licenseClass": "restricted",
+  "biobricks:merckCommercialUse": "prohibited",
+  "biobricks:licenseEvidence": [
+    {
+      "source": ".bb/provenance.jsonld",
+      "quote": "\"dcterms:license\": \"Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License\"",
+      "confidence": "medium"
+    },
+    {
+      "source": ".bb/brick.jsonld",
+      "quote": "\"dcterms:license\": \"http://phenol-explorer.eu/about/conditions-of-use\"",
+      "confidence": "medium"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Annotated by Claude licensing agent (slice 1296-1302). Phenol-Explorer (phenol-explorer.eu, developed by INRA) distributes its data under the Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported license, as recorded verbatim in the brick's own .bb/provenance.jsonld and pointed to by brick.jsonld's conditions-of-use link. I could not fetch the live conditions-of-use page directly (the domain serves a mismatched TLS certificate for *.wishartlab.com/*.lmdb.ca), so confidence is medium, resting on the in-repo provenance quote plus the well-known CC BY-NC-SA licensing of Phenol-Explorer. The NonCommercial clause makes this restricted and prohibits commercial redistribution; the ShareAlike clause additionally requires derivatives under the same license. A human should confirm the exact CC version on the live conditions-of-use page.",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "http://phenol-explorer.eu/downloads",
+      "dcterms:title": "Phenol-Explorer Database (v3.6)",
+      "dcterms:license": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "dcterms:publisher": "INRA (French National Institute for Agricultural Research)",
+      "dcat:downloadURL": "http://phenol-explorer.eu/system/downloads/current/",
+      "dcat:landingPage": "http://phenol-explorer.eu/about/conditions-of-use"
+    }
+  ]
+}
